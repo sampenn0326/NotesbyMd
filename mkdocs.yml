@@ -28,14 +28,17 @@ nav:
       - 飞行焦点: 激光基础和技术/飞行焦点.md
   - 激光与等离子体相互作用:                                     #一级导航
       - 快速手册: LaserPlasma/基本手册.md           #二级导航
-      - SRS&SBS: 激光等离子体相互作用/SRS&SBS.md
+      - SRS&SBS: 激光等离子体相互作用/受激拉曼散射.md
       - 激光与物质相互作用: 离子加速/激光与物质相互作用.md
       - 离子加速: 离子加速/离子加速[笔记].md
       - 等离子体光学: 离子加速/等离子体光学.md
   - 数值方法: 
       - WarpX:
+        - 基本结构: 数值方法/WarpX基本结构.md
+        - 边界条件: 数值方法/边界条件.md
         - FieldSolver: 数值方法/FieldSolver.md
         - RZ: 数值方法/RZ坐标.md
+        - MR: 数值方法/AMR.md
       - MEEP: 数值方法/MEEP使用.md
       - WPM方法: 数值方法/WPM方法.md
   - Codes:
