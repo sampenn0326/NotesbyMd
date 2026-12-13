@@ -1,0 +1,1627 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../RZ%E5%9D%90%E6%A0%87/">
+      
+      
+        <link rel="next" href="../MEEP%E4%BD%BF%E7%94%A8/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>MR - SamPenn</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/pku-red.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="SamPenn" class="md-header__button md-logo" aria-label="SamPenn" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            SamPenn
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              MR
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="SamPenn" class="md-nav__button md-logo" aria-label="SamPenn" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    SamPenn
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    激光基础和技术
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    激光基础和技术
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%BF%80%E5%85%89%E5%9F%BA%E7%A1%80%E5%92%8C%E6%8A%80%E6%9C%AF/%E5%B8%B8%E8%A7%81%E5%85%89%E6%9D%9F%E5%BD%A2%E5%BC%8F/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    常见光束
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%BF%80%E5%85%89%E5%9F%BA%E7%A1%80%E5%92%8C%E6%8A%80%E6%9C%AF/%E8%B6%85%E7%9F%AD%E8%84%89%E5%86%B2%E7%9A%84%E6%97%B6%E5%9F%9F%E9%A2%91%E5%9F%9F%E8%A1%A8%E5%BE%81/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    超短脉冲的时域频域表征
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%BF%80%E5%85%89%E5%9F%BA%E7%A1%80%E5%92%8C%E6%8A%80%E6%9C%AF/%E9%A3%9E%E8%A1%8C%E7%84%A6%E7%82%B9/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    飞行焦点
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    激光与等离子体相互作用
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    激光与等离子体相互作用
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../LaserPlasma/基本手册.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    快速手册
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%BF%80%E5%85%89%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%9B%B8%E4%BA%92%E4%BD%9C%E7%94%A8/%E5%8F%97%E6%BF%80%E6%8B%89%E6%9B%BC%E6%95%A3%E5%B0%84/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SRS&SBS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E7%A6%BB%E5%AD%90%E5%8A%A0%E9%80%9F/%E6%BF%80%E5%85%89%E4%B8%8E%E7%89%A9%E8%B4%A8%E7%9B%B8%E4%BA%92%E4%BD%9C%E7%94%A8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    激光与物质相互作用
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E7%A6%BB%E5%AD%90%E5%8A%A0%E9%80%9F/%E7%A6%BB%E5%AD%90%E5%8A%A0%E9%80%9F%5B%E7%AC%94%E8%AE%B0%5D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    离子加速
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E7%A6%BB%E5%AD%90%E5%8A%A0%E9%80%9F/%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E5%85%89%E5%AD%A6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    等离子体光学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值方法
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数值方法
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WarpX
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    WarpX
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../WarpX%E5%9F%BA%E6%9C%AC%E7%BB%93%E6%9E%84/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基本结构
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E8%BE%B9%E7%95%8C%E6%9D%A1%E4%BB%B6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    边界条件
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FieldSolver/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FieldSolver
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../RZ%E5%9D%90%E6%A0%87/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RZ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MR
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 细化之后计算域里的网格分层
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 为什么细化区域需要额外的粗场
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.2 为什么细化区域需要额外的粗场">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121-_cp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.1 物理与数学原理：为什么必须有 _cp
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#122-warpx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.2 结合 WarpX 具体实现过程
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.2.2 结合 WarpX 具体实现过程">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-level-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 场数据结构分配（以 Level 1 为例）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-deposition-restriction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 电流沉积与跨层传递（Deposition &amp; Restriction）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-evolvee-evolveb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 独立推进麦克斯韦方程（EvolveE / EvolveB）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-updateauxiliarydata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 合成辅助场（UpdateAuxiliaryData）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-gather-push" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 粒子场收集与推进（Gather &amp; Push）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 3 与其它模块/参数的兼容性
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MEEP%E4%BD%BF%E7%94%A8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEEP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../WPM%E6%96%B9%E6%B3%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WPM方法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Codes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Codes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Codes/Jupyter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jupyter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Codes/C%2B%2B/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    C++
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Codes/Input/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Input
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 细化之后计算域里的网格分层
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 为什么细化区域需要额外的粗场
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.2 为什么细化区域需要额外的粗场">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121-_cp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.1 物理与数学原理：为什么必须有 _cp
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#122-warpx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.2 结合 WarpX 具体实现过程
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.2.2 结合 WarpX 具体实现过程">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-level-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 场数据结构分配（以 Level 1 为例）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-deposition-restriction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 电流沉积与跨层传递（Deposition &amp; Restriction）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-evolvee-evolveb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 独立推进麦克斯韦方程（EvolveE / EvolveB）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-updateauxiliarydata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 合成辅助场（UpdateAuxiliaryData）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-gather-push" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 粒子场收集与推进（Gather &amp; Push）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 3 与其它模块/参数的兼容性
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="_1">一、基本原理</h1>
+<p>WarpX 的网格细化（Mesh Refinement，MR）是在<strong>覆盖整个计算域的粗网格上，叠加一个或多个局部细网格</strong>。粗层和细层都推进电磁场。粒子根据所在位置，选择在哪一层沉积电荷、电流，以及从哪一层取场。WarpX 的电磁细化还有一个关键步骤：用粗、细两套局部场解构造细区的取场结果，使细区粒子既感受到局域的高分辨率响应，也感受到细区外传来的场。</p>
+<h2 id="11">1.1 细化之后计算域里的网格分层</h2>
+<p>假设整个域的粗网格为 <span class="arithmatex">\(128\times512\)</span>，细化区域覆盖粗网格中的 <span class="arithmatex">\(64\times128\)</span> 个单元，两个方向的细化比都是 2。</p>
+<div class="arithmatex">\[
+\Delta x_1=\frac{\Delta x_0}{2},\qquad \Delta z_1=\frac{\Delta z_0}{2}
+\]</div>
+<p>细化区域内每个粗单元对应 <span class="arithmatex">\(2\times2=4\)</span> 个细单元。整个 <span class="arithmatex">\(128\times512\)</span> 的 Level 0 仍然存在，并且继续求场，包括被 Level 1 覆盖的部分。 单层细化时，可以把参与电磁算法的场分成下面四种。 <a href="https://warpx.readthedocs.io/en/26.09/usage/parameters.html">WarpX 26.09 documentation</a></p>
+<table>
+<thead>
+<tr>
+<th>记号</th>
+<th>存放位置</th>
+<th>分辨率</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(s\)</span></td>
+<td>父层主网格 <span class="arithmatex">\(L_0\)</span> 中与细化区重叠的部分</td>
+<td>粗</td>
+<td>提供包含全域源贡献的父层场</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(r\)</span></td>
+<td>Level 1 的 fine patch</td>
+<td>细</td>
+<td>求解细化区域贡献的细分辨率场</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(c\)</span></td>
+<td>Level 1 对应的 coarse patch</td>
+<td>粗</td>
+<td>求解同一区域贡献的粗分辨率场</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(a\)</span></td>
+<td>Level 1 的 auxiliary field</td>
+<td>细</td>
+<td><strong>组合</strong>父层场、局部粗场和局部细场，供细层内部粒子取场</td>
+</tr>
+</tbody>
+</table>
+<p>其中值得注意的是 <span class="arithmatex">\(s\)</span> 和 <span class="arithmatex">\(c\)</span> ：两者覆盖近似相同的物理范围，网格间距也相同，但求解问题不同。<span class="arithmatex">\(s\)</span> 是<strong>全域粗解的一部分</strong>，能包含从远处传播过来的波。<span class="arithmatex">\(c\)</span> 是<strong>局部粗解</strong>，有自己的局部边界，负责估计细化区域的源在粗分辨率下产生了多少场。</p>
+<p>还有一个常见混淆。一个 refinement patch 可以被 AMReX 切成多个 <strong>box</strong>，交给多个 MPI rank。两个相邻 Level 1 box 的接缝仍然是同分辨率接缝，主要涉及 guard cell 交换和共享节点同步。<strong>Level 1 覆盖区的外缘</strong>才是粗细层接口。把 <code>amr.max_grid_size</code> 改小会改变 box 划分和并行通信，细网格间距由 refinement ratio 决定。 <a href="https://warpx.readthedocs.io/en/26.09/usage/parameters.html">WarpX 26.09 documentation</a></p>
+<h2 id="12">1.2 为什么细化区域需要额外的粗场</h2>
+<p>WarpX 的电磁网格加密在 Level 1（以及所有大于 0 的加密层）额外维护一套<strong>粗场（Coarse Patch，后缀 <code>_cp</code>）</strong>，根本原因在于它采用了基于麦克斯韦方程线性叠加原理的<strong>替换法（Substitution Method）</strong>，用以彻底避免传统双向耦合网格在粗细交界面产生的<strong>虚假电磁波反射</strong>和<strong>虚假自作用力（spurious self-forces）</strong>。   </p>
+<h3 id="121-_cp">1.2.1 物理与数学原理：为什么必须有 <code>_cp</code></h3>
+<p>在传统的电磁 PIC 网格加密中，粗细网格在交界面直接交换边界条件。由于粗、细网格的数值色散关系不同，电磁波穿过交界面时会发生严重的非物理反射，粒子靠近交界面时也会受到虚假自作用力。   </p>
+<p>WarpX 采取的策略是<strong>解耦各层求解器，并用 PML（完美匹配层）包裹加密区边界</strong>：   </p>
+<ul>
+<li><strong>Level 0（父层）</strong> 求解的是<strong>全局所有粒子</strong>（Level 1 内部 + 外部）产生的粗分辨率电磁场。</li>
+<li><strong>Level 1 细网格（<code>_fp</code>）</strong> 只求解 <strong>Level 1 内部粒子</strong> 产生的高分辨率电磁场，其边界由 PML 吸收，外部的波不会直接传进来。   </li>
+</ul>
+<p>此时面临一个问题：Level 1 内部的粒子需要感受到<strong>总电磁场 = 内部源的高精度场 + 外部源传进来的场</strong>。为了从 Level 0 的全局场中“剥离”出纯粹的<strong>外部源场</strong>，就必须减掉“由 Level 1 内部源在粗网格上产生的那部分场”——这就是额外维护的 <strong>Level 1 粗场（<code>_cp</code>）</strong>。   </p>
+<p>最终，Level 1 上供粒子使用的总场（存于辅助网格 <code>_aux</code>）通过以下公式合成</p>
+<div class="arithmatex">\[
+F_1^{\text{aux}} = F_1^{\text{fp}} + \mathcal{I}\left[ F_0^{\text{aux}} - F_1^{\text{cp}} \right]
+\]</div>
+<ul>
+<li><span class="arithmatex">\(F_0^{\text{aux}}\)</span>：Level 0 的总场（内部源粗解 + 外部源粗解）。</li>
+<li><span class="arithmatex">\(F_1^{\text{cp}}\)</span>：Level 1 粗场补丁，<strong>分辨率与 Level 0 完全相同</strong>，物理范围仅限于 Level 1 区域，只包含<strong>内部源粗解</strong>。</li>
+<li><span class="arithmatex">\(F_0^{\text{aux}} - F_1^{\text{cp}}\)</span>：同分辨率直接相减，内部源的粗解被精确抵消，剩下的就是<strong>纯粹的外部源场</strong>。</li>
+<li><span class="arithmatex">\(\mathcal{I}[\cdot]\)</span>：粗到细的插值算子，将外部源场插值到 Level 1 的细网格上。</li>
+<li><span class="arithmatex">\(F_1^{\text{fp}}\)</span>：Level 1 细网格求解的<strong>内部源高精度场</strong>。</li>
+</ul>
+<h3 id="122-warpx">1.2.2 结合 WarpX 具体实现过程</h3>
+<p>在 WarpX 代码中，Level 0 只需要细场（即自身分辨率的 <code>_fp</code>）和辅助场（<code>_aux</code>），而 Level 1 及以上每一层都会在 <code>MultiFabRegister</code> 中额外分配 <code>_cp</code> 字段。一个典型时间步的执行流程如下：   </p>
+<h4 id="1-level-1">1. 场数据结构分配（以 Level 1 为例）</h4>
+<ul>
+<li><strong>Fine Patch (<code>_fp</code>)</strong>：<code>Efield_fp</code>, <code>Bfield_fp</code>, <code>current_fp</code>, <code>rho_fp</code>（细分辨率，覆盖 Level 1 区域）。</li>
+<li><strong>Coarse Patch (<code>_cp</code>)</strong>：<code>Efield_cp</code>, <code>Bfield_cp</code>, <code>current_cp</code>, <code>rho_cp</code>（与 Level 0 同分辨率，覆盖 Level 1 区域）。</li>
+<li><strong>Auxiliary Grid (<code>_aux</code>)</strong>：<code>Efield_aux</code>, <code>Bfield_aux</code>（细分辨率，仅存电磁场，专门用于粒子场收集）。</li>
+</ul>
+<h4 id="2-deposition-restriction">2. 电流沉积与跨层传递（Deposition &amp; Restriction）</h4>
+<ol>
+<li>Level 1 内的粒子将电流沉积到 <code>current_fp</code>（靠近加密区边缘 deposition buffer 内的粒子会直接沉积到 <code>current_buf</code> / <code>rho_buf</code>，避免边界截断误差）。</li>
+<li>将 <code>current_fp</code> 通过限制算子（插值）投影到同层的 <code>current_cp</code>。</li>
+<li>将 Level 1 的 <code>current_cp</code>（以及 buffer 电流）累加到父层 Level 0 的 <code>current_fp</code> 中。这样 Level 0 就拥有了全局完整的电流源。</li>
+</ol>
+<h4 id="3-evolvee-evolveb">3. 独立推进麦克斯韦方程（<code>EvolveE</code> / <code>EvolveB</code>）</h4>
+<p>求解器在三个网格上<strong>完全独立</strong>地推进电磁场，互不干扰：</p>
+<ul>
+<li><strong>Level 0</strong>：用全局电流推进 Level 0 的 <code>Efield_fp</code> 和 <code>Bfield_fp</code>。</li>
+<li><strong>Level 1 细场</strong>：用 <code>current_fp</code> 推进 Level 1 的 <code>Efield_fp</code> 和 <code>Bfield_fp</code>，四周由 PML 吸收边界包裹。</li>
+<li><strong>Level 1 粗场</strong>：用 <code>current_cp</code> 推进 Level 1 的 <code>Efield_cp</code> 和 <code>Bfield_cp</code>，四周<strong>同样</strong>由 PML 吸收边界包裹。   </li>
+</ul>
+<h4 id="4-updateauxiliarydata">4. 合成辅助场（<code>UpdateAuxiliaryData</code>）</h4>
+<p>调用 <code>WarpX::UpdateAuxiliaryDataSameType</code>（或 <code>UpdateAuxiliaryDataStagToNodal</code>）：   </p>
+<ol>
+<li>在粗网格分辨率下，计算 Level 0 对应子区域的场与 Level 1 <code>Efield_cp</code> / <code>Bfield_cp</code> 的差值。</li>
+<li>将差值插值到细网格，并与 <code>Efield_fp</code> / <code>Bfield_fp</code> 相加，结果写入 <code>Efield_aux</code> 和 <code>Bfield_aux</code>。</li>
+</ol>
+<h4 id="5-gather-push">5. 粒子场收集与推进（Gather &amp; Push）</h4>
+<ul>
+<li>Level 1 内部绝大部分粒子直接从 <code>Efield_aux</code> 和 <code>Bfield_aux</code> 收集电磁场并推进。</li>
+<li>靠近加密区边缘（gather buffer）的粒子，则从 <code>Efield_cax</code> / <code>Bfield_cax</code>（即 Level 0 辅助场的拷贝）收集场，进一步平滑过渡区、抑制虚假自作用力。</li>
+</ul>
+<p>这种以“多算一套小范围粗场”为代价的设计，换取了<strong>父层完全不受子层干扰</strong>的特性：内部波在细网格和粗场补丁中各自被 PML 吸收，外部波只在同分辨率的粗网格上传播，从而在根本上消除了粗细网格交界面的波反射问题。 </p>
+<h2 id="1-3">1. 3 与其它模块/参数的兼容性</h2>
+<p>Yee 和 PSATD 与 MR 相关的参数差异</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>Yee</th>
+<th>PSATD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>warpx.do_subcycling</code></td>
+<td>显式推进支持 <code>1</code>，要求一级细化且各方向细化比为 2。关闭时，各层共用时间步。</td>
+<td>仅支持 <code>0</code>，各层共用时间步。</td>
+</tr>
+<tr>
+<td><code>warpx.cfl</code> / <code>warpx.const_dt</code></td>
+<td>用 <code>cfl</code> 控制自动计算的时间步。开启 subcycling 后，各层按各自的网格间距确定时间步。也可用 <code>const_dt</code> 指定固定步长。</td>
+<td>可用 <code>const_dt</code> 指定各层共用的固定步长。</td>
+</tr>
+<tr>
+<td><code>algo.current_deposition</code></td>
+<td>默认采用 <code>esirkepov</code>。</td>
+<td>标准 PSATD 默认采用 <code>direct</code>，也可显式选择 <code>esirkepov</code>。</td>
+</tr>
+<tr>
+<td><code>psatd.current_correction</code></td>
+<td>不适用。</td>
+<td>控制谱空间电流修正。标准 PSATD 使用 <code>direct</code> 沉积时通常默认开启。采用 Esirkepov 等电荷守恒沉积，或启用文档列出的散度清理设置时，默认行为会改变。</td>
+</tr>
+<tr>
+<td><code>psatd.periodic_single_box_fft</code></td>
+<td>不适用。</td>
+<td><code>0</code> 使用包含保护单元的局部 FFT。<code>1</code> 仅适用于全域周期且只有一个网格块的情形。</td>
+</tr>
+<tr>
+<td><code>psatd.nox</code> / <code>psatd.noz</code></td>
+<td>不适用。</td>
+<td>控制各方向的谱求解阶数，26.09 默认均为 <code>16</code>。</td>
+</tr>
+<tr>
+<td><code>psatd.nx_guard</code> / <code>psatd.nz_guard</code></td>
+<td>不适用。Yee 的保护单元由其数值模板和通信需求决定。</td>
+<td>控制局部 FFT 的保护单元宽度。默认自动设定，文档给出的规则是交错网格取求解阶数的一半，同位网格取求解阶数。</td>
+</tr>
+<tr>
+<td><code>amr.max_grid_size</code> / <code>amr.blocking_factor</code></td>
+<td>控制网格块划分与对齐。</td>
+<td>同样控制网格块划分与对齐。使用局部 FFT 时，网格块划分还决定 FFT 子域的布局。</td>
+</tr>
+</tbody>
+</table>
+<p>其中最直接最切题的还是 <code>do_subcycing</code> 。WarpX 26.09 的 <code>warpx.do_subcycling = 1</code> 只支持 <code>amr.max_level = 1</code>，且每个模拟方向的空间细化比都必须是 2。 这里的 <code>max_level = 1</code> 表示有 Level 0 和 Level 1 两级网格。粗层走 1 个时间步，细层走 2 个半步。该功能还要求使用显式 FDTD 场求解器，例如 Yee、CKC 或 ECT。</p>
+<p>这意味着如果选取 <code>amr.max_level = 2</code> ，只可能在空间分辨率上节省计算，而不能拉长时间步长， <code>dt</code> 此时必须将就最细的 <code>level</code> 。</p>
+<p>此外还有一些两边共有、但容易和 PSATD guard cells 混淆的参数</p>
+<ul>
+<li><code>warpx.n_current_deposition_buffer</code> 控制细化边缘多宽的区域内，粒子把电荷和电流沉积到粗层。默认自动取值，以容纳细网格上的粒子形状。</li>
+<li><code>warpx.n_field_gather_buffer</code> 控制细化边缘多宽的区域内，粒子从粗层取场。默认比电流沉积缓冲带多一个细格。</li>
+<li><code>warpx.pml_ncell</code>、<code>warpx.pml_delta</code> 控制 PML 的格数和吸收剖面参数。</li>
+</ul>
+<p>这三类区域的用途不同：粒子缓冲带决定粒子与哪一层耦合，FFT guard cells 给局部谱推进提供邻域数据，PML 用来吸收波。</p>
+<p><img alt="Gemini_Generated_Image_1z6rhl1z6rhl1z6r" src="../AMR.assets/Gemini_Generated_Image_1z6rhl1z6rhl1z6r.jpg" /></p>
+<h1 id="_2">二、算例测试</h1>
+<h2 id="21-ch">2.1 平面CH靶的平面波加速</h2>
+<p>联合比较 MR 和 <code>Yee/PSATD</code> 求解器的搭配问题，理论上具有四种组合，但视细节参数可能有补充，比如 <code>subcycling</code> 是否开启，这在 <code>PSATD</code> 中是不支持的。</p>
+<h3 id="211-setup">2.1.1 Setup</h3>
+<p>物理参数相同。</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>激光CP/波长</td>
+<td><span class="arithmatex">\(a_0 =100/ \lambda =1 \mu \mathrm{m}\)</span></td>
+</tr>
+<tr>
+<td>横/纵profile</td>
+<td>平面波/平台型 $ 1+8+1 T_0$</td>
+</tr>
+<tr>
+<td>CH混合靶厚度</td>
+<td><span class="arithmatex">\(100 \mathrm{nm}\)</span></td>
+</tr>
+<tr>
+<td>C/H密度</td>
+<td><span class="arithmatex">\(60 n_c /60n_c\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>数值参数，差异仅在mesh。</p>
+<ul>
+<li>
+<p>基准版本： <span class="arithmatex">\(\Delta x =\Delta z = 5 \mathrm{nm}\)</span> ；</p>
+</li>
+<li>
+<p>mesh level 1：全局 <span class="arithmatex">\(\Delta x= \Delta z = 10 \mathrm{nm}\)</span> ，mesh范围内细化为 <span class="arithmatex">\(5 \mathrm{nm}\)</span> 。</p>
+</li>
+</ul>
+<p>基准版本的高分辨率是考虑到足以分辨不稳定性。</p>
+<p><img alt="CH_mesh_geometry" src="../AMR.assets/CH_mesh_geometry.png" /></p>
+<h3 id="222">2.2.2 基本结果</h3>
+<h4 id="_3">运算成本比较</h4>
+<ul>
+<li>mesh level 1：25 min 25s</li>
+<li>base：67 min 15 s</li>
+</ul>
+<h4 id="_4">基本能谱比较</h4>
+<p><img alt="image-20261130122329433" src="../AMR.assets/image-20261130122329433.png" /></p>
+<h4 id="_5">场和密度分布比较</h4>
+<p>初步比较</p>
+<p><img alt="image-20261130125756357" src="../AMR.assets/image-20261130125756357.png" /></p>
+<p><img alt="image-20261130130115786" src="../AMR.assets/image-20261130130115786.png" /></p>
+<p>mesh是否影响物理，不能仅看场分布是否对不上，更重要的是模的差异。</p>
+<p>横向密度演化：</p>
+<p><img alt="image-20261130130828258" src="../AMR.assets/image-20261130130828258.png" /></p>
+<p>空间FT</p>
+<p><img alt="image-20261130141911762" src="../AMR.assets/image-20261130141911762.png" /></p>
+<p><code>mesh level = 1</code> 对于能谱影响较小，对于场分布、不稳定性会稍有改变。本案例中mesh区域占 <span class="arithmatex">\(0.375\)</span> ，而运算时间为全基准的 <span class="arithmatex">\(\sim 0.373\)</span> 。</p>
+<h3 id="223">2.2.3 场求解器比较</h3>
+<p>PSATD+MR和Yee+MR的比较。这两者由于求解器不同，其它模块也有连带差异，例如电荷沉积等等。</p>
+<p>基本能谱比较</p>
+<p><img alt="image-20261130162139377" src="../AMR.assets/image-20261130162139377.png" /></p>
+<p>其中K95表示从零到能谱权重 <span class="arithmatex">\(95 \%\)</span> 分位置的动能。（注意并非截止能量的 <span class="arithmatex">\(0.95\)</span> 倍）</p>
+<p>场和密度比较</p>
+<p><img alt="image-20261130162212609" src="../AMR.assets/image-20261130162212609.png" /></p>
+<p><img alt="image-20261130162227610" src="../AMR.assets/image-20261130162227610.png" /></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

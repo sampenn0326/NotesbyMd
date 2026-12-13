@@ -1,0 +1,1399 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>束流驱动非线性等离子体波与相对论等离子体镜 - SamPenn</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/pku-red.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="SamPenn" class="md-header__button md-logo" aria-label="SamPenn" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            SamPenn
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              束流驱动非线性等离子体波与相对论等离子体镜
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="SamPenn" class="md-nav__button md-logo" aria-label="SamPenn" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    SamPenn
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    激光基础和技术
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    激光基础和技术
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%BF%80%E5%85%89%E5%9F%BA%E7%A1%80%E5%92%8C%E6%8A%80%E6%9C%AF/%E5%B8%B8%E8%A7%81%E5%85%89%E6%9D%9F%E5%BD%A2%E5%BC%8F/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    常见光束
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%BF%80%E5%85%89%E5%9F%BA%E7%A1%80%E5%92%8C%E6%8A%80%E6%9C%AF/%E8%B6%85%E7%9F%AD%E8%84%89%E5%86%B2%E7%9A%84%E6%97%B6%E5%9F%9F%E9%A2%91%E5%9F%9F%E8%A1%A8%E5%BE%81/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    超短脉冲的时域频域表征
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%BF%80%E5%85%89%E5%9F%BA%E7%A1%80%E5%92%8C%E6%8A%80%E6%9C%AF/%E9%A3%9E%E8%A1%8C%E7%84%A6%E7%82%B9/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    飞行焦点
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    激光与等离子体相互作用
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    激光与等离子体相互作用
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../LaserPlasma/基本手册.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    快速手册
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%BF%80%E5%85%89%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%9B%B8%E4%BA%92%E4%BD%9C%E7%94%A8/%E5%8F%97%E6%BF%80%E6%8B%89%E6%9B%BC%E6%95%A3%E5%B0%84/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SRS&SBS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E7%A6%BB%E5%AD%90%E5%8A%A0%E9%80%9F/%E6%BF%80%E5%85%89%E4%B8%8E%E7%89%A9%E8%B4%A8%E7%9B%B8%E4%BA%92%E4%BD%9C%E7%94%A8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    激光与物质相互作用
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E7%A6%BB%E5%AD%90%E5%8A%A0%E9%80%9F/%E7%A6%BB%E5%AD%90%E5%8A%A0%E9%80%9F%5B%E7%AC%94%E8%AE%B0%5D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    离子加速
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E7%A6%BB%E5%AD%90%E5%8A%A0%E9%80%9F/%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E5%85%89%E5%AD%A6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    等离子体光学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值方法
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数值方法
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WarpX
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    WarpX
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%80%BC%E6%96%B9%E6%B3%95/WarpX%E5%9F%BA%E6%9C%AC%E7%BB%93%E6%9E%84/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基本结构
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%80%BC%E6%96%B9%E6%B3%95/%E8%BE%B9%E7%95%8C%E6%9D%A1%E4%BB%B6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    边界条件
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%80%BC%E6%96%B9%E6%B3%95/FieldSolver/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FieldSolver
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%80%BC%E6%96%B9%E6%B3%95/RZ%E5%9D%90%E6%A0%87/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RZ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%80%BC%E6%96%B9%E6%B3%95/AMR/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%80%BC%E6%96%B9%E6%B3%95/MEEP%E4%BD%BF%E7%94%A8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEEP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%95%B0%E5%80%BC%E6%96%B9%E6%B3%95/WPM%E6%96%B9%E6%B3%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WPM方法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Codes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Codes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Codes/Jupyter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jupyter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Codes/C%2B%2B/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    C++
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Codes/Input/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Input
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 物理模型与控制方程
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. 物理模型与控制方程">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        基本假设
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        方程无量纲化与哈密顿守恒
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        分区平顶束流模型
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2interior-plasma-waves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.束流内部等离子体波（Interior Plasma Waves）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.束流内部等离子体波（Interior Plasma Waves）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        存在判据：负电荷束流的排斥极限
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 极值电势、最大电子能量与波破阈值
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 峰值电子密度与电场幅值
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 内部波波长与“亚等离子体波长收缩”效应
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 对束长与束流轮廓的鲁棒性
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        附录
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="附录">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        电子的归一化哈密顿量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        主控方程推导
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="_1">束流驱动非线性等离子体波与相对论等离子体镜</h1>
+<h2 id="1">1. 物理模型与控制方程</h2>
+<h4 id="_2">基本假设</h4>
+<ol>
+<li><strong>一维近似</strong>：驱动束横向半径满足宽束条件 <span class="arithmatex">\(k_p r_b \gg 1\)</span>（<span class="arithmatex">\(k_p = \omega_{pe}/c\)</span>，<span class="arithmatex">\(\omega_{pe} = \sqrt{e^2 n_0 / \epsilon_0 m_e}\)</span>），仅考虑纵向场，横向动量 <span class="arithmatex">\(p_\perp = 0\)</span>。</li>
+<li><strong>冷无碰撞等离子体与静止离子</strong>：关注电子的瞬时响应，忽略重离子运动。</li>
+<li><strong>准静态刚性驱动束</strong>：驱动束能量足够高，演化可忽略，密度分布满足 <span class="arithmatex">\(n_b(x,t) = n_b(x - v_b t)\)</span>。驱动束穿行、扰动背景等离子体，在其中激发强尾场，但近似认为这份能量转移对于驱动束来说是忽略不计的，在背景等离子体中却效果显著。在解析中，始终把驱动束电子密度 <span class="arithmatex">\(n_b\)</span> 作为固定外源，其演化和分布全程已知，和背景等离子体的电子密度 <span class="arithmatex">\(n_e\)</span> 分开写。</li>
+</ol>
+<h4 id="_3">方程无量纲化与哈密顿守恒</h4>
+<p>从一维泊松方程与电子连续性方程出发</p>
+<div class="arithmatex">\[
+\frac{\partial^2 \varphi}{\partial x^2} = \frac{e}{\epsilon_0}(n_e - n_0 - q n_b), \qquad \frac{\partial j_e}{\partial x} - e\frac{\partial n_e}{\partial t} = 0 \tag{1}
+\]</div>
+<p>其中 <span class="arithmatex">\(j_e = -e v_e n_e\)</span>，<span class="arithmatex">\(q = +1\)</span>（质子/正电子）或 <span class="arithmatex">\(q = -1\)</span>（电子/μ子）。引入随动坐标 <span class="arithmatex">\(\xi = x - v_b t\)</span>（变换关系 <span class="arithmatex">\(\partial_x = \partial_\xi\)</span>，<span class="arithmatex">\(\partial_t = -v_b \partial_\xi\)</span>）及如下无量纲归一化</p>
+<div class="arithmatex">\[
+\frac{eE}{m_e \omega_{pe} c} \to E, \quad \frac{p}{m_e c} \to p, \quad \frac{e\varphi}{m_e c^2} \to \phi, \quad \beta = \frac{v}{c}, \quad \frac{n_e}{n_0} \to n_e, \quad \rho_b = \frac{q n_b}{n_0}, \quad \frac{\omega_{pe}}{c}\xi \to \xi
+\]</div>
+<p>结合束流前方静止等离子体的初始条件 <span class="arithmatex">\(n_e(\xi=0)=1, \beta_e(\xi=0)=0\)</span>，积分连续性方程直接得电子密度与速度的关系（驱动束速度 <span class="arithmatex">\(\beta _b\)</span> 为常数，所以下式就是 <span class="arithmatex">\(n_e\)</span> 和 <span class="arithmatex">\(\beta _e\)</span> 的简单直接代数关系）</p>
+<div class="arithmatex">\[
+n_e = \frac{1}{1 - \beta_e/\beta_b}\tag{2}
+\]</div>
+<p>利用一维非线性等离子体波中电子的归一化哈密顿守恒量（Esarey &amp; Pilloff 1995）[附录简单推导]</p>
+<div class="arithmatex">\[
+h(\xi, p_x) = \gamma_e - \beta_b p_x - \phi(\xi) = h_0 = 1 \implies \gamma_e - \beta_b p_x = 1 + \phi \tag{3}
+\]</div>
+<p>综合(1)(2)(3)式，考虑 <span class="arithmatex">\(\gamma_e = \sqrt{1 + p_x^2}\)</span>，消去 <span class="arithmatex">\(p_x\)</span> 与 <span class="arithmatex">\(\beta_e\)</span>，得到任意速度 <span class="arithmatex">\(\beta_b\)</span>（任意 <span class="arithmatex">\(\gamma_b\)</span>）下精确的<strong>主控非线性微分方程 [PRE Eq. (7)]</strong> [附录]</p>
+<div class="arithmatex">\[
+\frac{\partial^2 \phi}{\partial \xi^2} = \gamma_b^2 \left[\frac{\beta_b}{\sqrt{1 - \frac{1}{\gamma_b^2(1+\phi)^2}}} - 1\right] - \rho_b\qquad \left( \phi ''=-\frac{d\gamma _e}{d\phi}-\rho _b \right) \tag{4}
+\]</div>
+<p>同时可显式写出等离子体电子洛伦兹因子随标量势 <span class="arithmatex">\(\phi\)</span> 的变化关系 <strong>[PRE Eq. (8)]</strong></p>
+<div class="arithmatex">\[
+\gamma_e(\phi) = \gamma_b^2 (1+\phi)\left[1 - \beta_b \sqrt{1 - \frac{1}{\gamma_b^2(1+\phi)^2}}\right] \tag{5}
+\]</div>
+<p>将主控方程两边同乘 <span class="arithmatex">\(\phi' = \partial_\xi \phi\)</span> 并积分，得到全区域普适的<strong>首次积分（能量守恒方程）[PRE Eq. (9)]</strong></p>
+<div class="arithmatex">\[
+\frac{{\phi'}^2}{2} + \rho_b \phi + \gamma_e(\phi) = C \tag{6}
+\]</div>
+<p>其中 <span class="arithmatex">\(E = -\phi'\)</span>，积分常数 <span class="arithmatex">\(C = \gamma_0 + E_0^2/2 + \rho_{b,0}\phi_0\)</span> 由区域边界初值决定。在得到(4)以及其前面方程时，都假设 <span class="arithmatex">\(\beta _b\)</span> 为常数。但是对于 <span class="arithmatex">\(\rho _b\)</span> 没有限制。然而从(4)积分得到(6)要求 <span class="arithmatex">\(\rho _b\)</span> 也是常数，但并不要求它是无限长的均匀驱动束。</p>
+<h4 id="_4">分区平顶束流模型</h4>
+<p>为求得解析解，将驱动束近似为非绝热平顶分布（前沿陡峭，满足 <span class="arithmatex">\(\vert{}\rho_b / \partial_\xi \rho_b\vert{} \ll \lambda_{pe}\)</span>）</p>
+<ul>
+<li><strong>内部区（Interior）</strong>：<span class="arithmatex">\(-L_b &lt; \xi &lt; 0\)</span>，<span class="arithmatex">\(\rho_b(\xi) = \rho_b = \text{const}\)</span>；</li>
+<li><strong>尾场区（Wake）</strong>：<span class="arithmatex">\(\xi &lt; -L_b\)</span>，<span class="arithmatex">\(\rho_b = 0\)</span>。</li>
+</ul>
+<h2 id="2interior-plasma-waves">2.束流内部等离子体波（Interior Plasma Waves）</h2>
+<p>在内部区 <span class="arithmatex">\(-L_b &lt; \xi &lt; 0\)</span>，束流前方初值给出 <span class="arithmatex">\(C = 1\)</span>（<span class="arithmatex">\(\gamma_0=1, \phi_0 = \phi_0' = 0\)</span>）。</p>
+<h4 id="_5">存在判据：负电荷束流的排斥极限</h4>
+<p>振荡的存在要求电场具有驻点（<span class="arithmatex">\(\phi'' = 0\)</span>）。由 Eq. (7) 可解得实数解存在的充要条件为：</p>
+<div class="arithmatex">\[\rho_b &gt; -\frac{1}{1 + \beta_b}\]</div>
+<p>在相对论驱动下（<span class="arithmatex">\(\beta_b \approx 1\)</span>），该条件化为：</p>
+<div class="arithmatex">\[\rho_b &gt; -\frac{1}{2}\]</div>
+<p><strong>物理含义</strong>：当高密度负电荷束流满足 <span class="arithmatex">\(\rho_b \le -1/2\)</span> 时，束流对背景等离子体电子的静电排斥力过强，电子无法在束流内部形成恢复振荡，因此<strong>不存在内部等离子体波</strong>；相反，对于任意正电荷束流（<span class="arithmatex">\(\rho_b &gt; 0\)</span>），内部波总是存在。</p>
+<h4 id="2">2. 极值电势、最大电子能量与波破阈值</h4>
+<p>由电场零点条件 <span class="arithmatex">\(\phi' = 0\)</span>，联立 Eqs. (8)-(9) 解得两个极值点：<span class="arithmatex">\(\phi_0 = 0\)</span> 与非零极值点</p>
+<div class="arithmatex">\[\phi_m = -\frac{2\rho_b(1 - 1/\gamma_b^2)}{2\rho_b + 1 + \rho_b^2/\gamma_b^2}\]</div>
+<ul>
+<li>对正束流（<span class="arithmatex">\(\rho_b &gt; 0\)</span>）：<span class="arithmatex">\(\phi_m &lt; 0\)</span> 为势谷（极小值）；</li>
+<li>对负束流（<span class="arithmatex">\(\rho_b &lt; 0\)</span>）：<span class="arithmatex">\(\phi_m &gt; 0\)</span> 为势峰（极大值）。</li>
+</ul>
+<p>将 <span class="arithmatex">\(\phi_m\)</span> 代入 Eq. (8)，得到内部波中电子的<strong>最大洛伦兹因子 [PRE Eq. (10)]</strong>：</p>
+<div class="arithmatex">\[\gamma_{\max} = 1 + \frac{2\rho_b^2 \beta_b^2}{2\rho_b + 1 + (\rho_b/\gamma_b)^2}\]</div>
+<p>令 <span class="arithmatex">\(\gamma_{\max} \to \gamma_b\)</span>（等离子体电子追上驱动束，发生首次振荡周期内的波破），立即解得<strong>正负束流通用的波破电荷密度阈值 [PRE Eq. (11)]</strong>：</p>
+<div class="arithmatex">\[\rho_{\text{wb},\pm} = \begin{cases} \gamma_b, &amp; \rho_b &gt; 0 \quad \text{（正电荷驱动）} \\ -\dfrac{\gamma_b}{2\gamma_b + 1}, &amp; \rho_b &lt; 0 \quad \text{（负电荷驱动）} \end{cases}\]</div>
+<blockquote>
+<p><strong>关键物理洞察</strong>：正负束流触发波破的密度门槛具有极度不对称性。高能质子束（<span class="arithmatex">\(\gamma_b \gg 1\)</span>）需要极高密度（<span class="arithmatex">\(n_b \approx \gamma_b n_0\)</span>）才发生波破；而高能电子束只要密度逼近背景密度的一半（<span class="arithmatex">\(n_b \to 0.5 n_0\)</span>）即可触发波破。</p>
+</blockquote>
+<h4 id="3">3. 峰值电子密度与电场幅值</h4>
+<ul>
+<li><strong>内部波峰值电子密度 [PRE Eq. (12)]</strong>：</li>
+</ul>
+<p>$<span class="arithmatex">\(n_{\text{int}} = 1 + \frac{2\rho_b(1+\rho_b)}{1 - (\rho_b/\gamma_b)^2}\)</span>$</p>
+<ul>
+<li>对高密度正束流（<span class="arithmatex">\(\gamma_b^2 \gg \rho_b^2 \gg 1\)</span>）：<span class="arithmatex">\(n_{\text{int}} \approx 2\rho_b^2\)</span>，呈<strong>二次方高速增长</strong>；当 <span class="arithmatex">\(\rho_b \to \gamma_b\)</span> 时分母趋零，密度发散至奇点（波破并俘获电子），这正是构建超高反射率相对论镜的物理基础。</li>
+<li>
+<p>对负束流（<span class="arithmatex">\(\rho_b &lt; 0\)</span>）：因 <span class="arithmatex">\(\phi_m &gt; 0\)</span>，Eq. (12) 给出的是电子密度<strong>最小值</strong>，而内部波峰值电子密度恒为平庸值 <span class="arithmatex">\(n_{\text{int}} = 1\)</span>（位于 <span class="arithmatex">\(\phi_0 = 0\)</span>）。</p>
+</li>
+<li>
+<p><strong>内部波电场幅值 [PRE Eq. (13)]</strong>（由 <span class="arithmatex">\(\phi''=0\)</span> 解出 <span class="arithmatex">\(\phi_E = \frac{1+\rho_b/\gamma_b^2}{\sqrt{2\rho_b + 1 + (\rho_b/\gamma_b)^2}} - 1\)</span> 代入 Eq. (9)）：</p>
+</li>
+</ul>
+<p>$<span class="arithmatex">\(\frac{E_{\text{int}}^2}{2} = \rho_b + 1 - \sqrt{2\rho_b + 1 + \left(\frac{\rho_b}{\gamma_b}\right)^2}\)</span>$</p>
+<ul>
+<li>相对论极限（<span class="arithmatex">\(\gamma_b^2 \gg 1\)</span>）：<span class="arithmatex">\(E_{\text{int}}^2 / 2 \approx \rho_b + 1 - \sqrt{2\rho_b + 1}\)</span>；</li>
+<li>线性极限（<span class="arithmatex">\(\rho_b^2 \ll 1\)</span>）：<span class="arithmatex">\(E_{\text{int}} \approx \vert{}\rho_b\vert{}\)</span>；</li>
+<li>特殊点 <span class="arithmatex">\(\rho_b = -1/2\)</span>：最大减速场 <span class="arithmatex">\(E_{\text{int}} = \sqrt{1 - 1/\gamma_b}\)</span>，在高速下收敛至 <span class="arithmatex">\(1\)</span>（即冷波破场 <span class="arithmatex">\(m_e c \omega_{pe}/e\)</span>）。</li>
+</ul>
+<h4 id="4">4. 内部波波长与“亚等离子体波长收缩”效应</h4>
+<p>对 Eq. (9) 积分得 <span class="arithmatex">\(\xi(\phi)\)</span>，在两零点 <span class="arithmatex">\(\phi_0 = 0\)</span> 与 <span class="arithmatex">\(\phi_m\)</span> 间积分即得半波长 <strong>[PRE Eqs. (14)-(15)]</strong>：</p>
+<div class="arithmatex">\[\frac{\lambda_{\text{int}}}{\lambda_{pe}} = -\frac{\xi(\phi_m)}{\pi} = -\frac{1}{\pi}\int_0^{\phi_m} \frac{1}{\sqrt{2[1 - \gamma_e(\varphi) - \rho_b \varphi]}}\,d\varphi\]</div>
+<p>在 <span class="arithmatex">\(\gamma_b^2 \gg 1\)</span> 且 <span class="arithmatex">\(\gamma_b^2 \gg \rho_b^2\)</span> 极限下，可得封闭解析解 <strong>[PRE Eq. (16)]</strong>：</p>
+<div class="arithmatex">\[\frac{\lambda_{\text{int}}}{\lambda_{pe}} = \frac{2}{\pi} \frac{E\left(\frac{2\rho_b}{2\rho_b+1}\right)}{\sqrt{2\rho_b + 1}}\]</div>
+<p>其中 <span class="arithmatex">\(E(k) = \int_0^{\pi/2}\sqrt{1 - k^2\sin^2\theta}\,d\theta\)</span> 为第二类完全椭圆积分。</p>
+<ul>
+<li><strong>负束流（</strong><span class="arithmatex">\(-1/2 &lt; \rho_b \le 0\)</span><strong>）</strong>：随负电荷密度增大，波长伸长并在 <span class="arithmatex">\(\rho_b \to -1/2\)</span> 时发散至无穷大；</li>
+<li><strong>正束流（</strong><span class="arithmatex">\(\rho_b \gg 1\)</span><strong>）</strong>：展开得 <span class="arithmatex">\(\lambda_{\text{int}}/\lambda_{pe} \approx (2/\rho_b)^{1/2}/\pi\)</span>（即 <span class="arithmatex">\(\lambda_{\text{int}} \approx 2\sqrt{2/\rho_b}/k_{pe}\)</span>）。<strong>与所有常规非线性尾场波长随非线性增强而拉长截然相反，正束流内部波的波长会随密度增加而显著压缩至线性等离子体波长</strong> <span class="arithmatex">\(\lambda_{pe}\)</span> <strong>以下！</strong></li>
+</ul>
+<h4 id="5">5. 对束长与束流轮廓的鲁棒性</h4>
+<ul>
+<li><strong>束长无关性</strong>：内部波的激发由束流前沿初值唯一决定，参数 <span class="arithmatex">\(L_b\)</span> 不进入任何内部波公式，因此其非线性度、幅值、波长对束长涨落高度不敏感。</li>
+<li><strong>轮廓鲁棒性（PRE Fig. 4）</strong>：作者测试了超高斯分布 <span class="arithmatex">\(\rho_b(\xi) = \rho_b e^{-(2\xi/L_b)^{2n}}\)</span>（<span class="arithmatex">\(\rho_b=4, \gamma_b=100, L_b=\lambda_{\text{int}}\)</span>）。当 <span class="arithmatex">\(n=100\)</span>（近乎平顶）和 <span class="arithmatex">\(n=10\)</span>（平滑上升沿）时，数值解与解析理论高度吻合；即便退化到高斯轮廓（<span class="arithmatex">\(n=1\)</span>，前沿梯度接近 <span class="arithmatex">\(\vert{}\rho_b/\partial_\xi\rho_b\vert{} \approx \lambda_{pe}\)</span>），仍与理论保持定性一致且波长相当。</li>
+</ul>
+<h2 id="_6">附录</h2>
+<h3 id="_7">电子的归一化哈密顿量</h3>
+<p>用两步一维相对论运动方程可以直接得出守恒。首先一维静电场中电子的无量纲运动方程为</p>
+<div class="arithmatex">\[
+\dfrac{dp_x}{dt} = -E = \dfrac{\partial \phi}{\partial x}
+\]</div>
+<p>在准静态随动坐标 <span class="arithmatex">\(\xi = x - \beta_b t\)</span> 下，全导数 <span class="arithmatex">\(\dfrac{d}{dt} = (\beta_e - \beta_b)\dfrac{d}{d\xi}\)</span>，再结合相对论关系 <span class="arithmatex">\(\dfrac{d\gamma_e}{d\xi}=\beta_e \dfrac{dp_x}{d\xi}\)</span>，直接得到</p>
+<div class="arithmatex">\[
+(\beta_e - \beta_b)\frac{dp_x}{d\xi} = \frac{d\phi}{d\xi} \implies \frac{d}{d\xi}\bigl(\gamma_e - \beta_b p_x - \phi\bigr) = 0
+\]</div>
+<p>所以 <span class="arithmatex">\(h = \gamma_e - \beta_b p_x - \phi\)</span> 就是波系中电子的<strong>机械能守恒量</strong>；再代入束流前方电子静止的初值（<span class="arithmatex">\(\gamma_e=1, p_x=0, \phi=0\)</span>），即得 <span class="arithmatex">\(h_0 = 1\)</span>。</p>
+<h3 id="_8">主控方程推导</h3>
+<p>利用<strong>三个代数/洛伦兹恒等技巧</strong></p>
+<p><strong>记 <span class="arithmatex">\(\psi \equiv 1 + \phi\)</span>，把 <span class="arithmatex">\(n_e\)</span> 改写成两个“类洛伦兹组合”的比值</strong></p>
+<p>先用 <span class="arithmatex">\(\beta_e = p_x/\gamma_e\)</span> 整理电子密度</p>
+<div class="arithmatex">\[
+n_e = \frac{1}{1 - \beta_e/\beta_b} = \frac{\beta_b \gamma_e}{\beta_b \gamma_e - p_x}
+\]</div>
+<p>此时分子是 <span class="arithmatex">\(\gamma_e\)</span>，分母是 <span class="arithmatex">\(\beta_b \gamma_e - p_x\)</span>，而已知守恒量是 <span class="arithmatex">\(\gamma_e - \beta_b p_x = \psi\)</span>。</p>
+<p><strong>用平方差恒等式一步求出分母 <span class="arithmatex">\(\beta_b \gamma_e - p_x\)</span>（最关键一步）</strong></p>
+<p>直接对两个组合取平方差，并代入 <span class="arithmatex">\(\gamma_e^2 - p_x^2 = 1\)</span> 与 <span class="arithmatex">\(1 - \beta_b^2 = 1/\gamma_b^2\)</span></p>
+<div class="arithmatex">\[
+(\gamma_e - \beta_b p_x)^2 - (\beta_b \gamma_e - p_x)^2 = (1 - \beta_b^2)(\gamma_e^2 - p_x^2) = \frac{1}{\gamma_b^2}
+\]</div>
+<p>由于波破前 <span class="arithmatex">\(\beta_e &lt; \beta_b \implies \beta_b \gamma_e - p_x &gt; 0\)</span>，直接开正根即得</p>
+<div class="arithmatex">\[
+\beta_b \gamma_e - p_x = \sqrt{\psi^2 - \frac{1}{\gamma_b^2}} = \psi\sqrt{1 - \frac{1}{\gamma_b^2 \psi^2}}
+\]</div>
+<p><strong>用线性消元直接写出 <span class="arithmatex">\(\gamma_e\)</span>，再合并常数项 <span class="arithmatex">\(1\)</span></strong></p>
+<p>把 <span class="arithmatex">\(\gamma_e\)</span> 写成上述两个已知组合的线性组合（本质是反洛伦兹变换），无需再求 <span class="arithmatex">\(p_x\)</span></p>
+<div class="arithmatex">\[
+\gamma_e = \gamma_b^2\Bigl[(\gamma_e - \beta_b p_x) - \beta_b(\beta_b\gamma_e - p_x)\Bigr] = \gamma_b^2\psi\left(1 - \beta_b\sqrt{1 - \frac{1}{\gamma_b^2\psi^2}}\right)
+\]</div>
+<p>这就是 <strong>Eq. (8)</strong>。将其直接除以步骤 2 的分母，得</p>
+<div class="arithmatex">\[
+n_e = \gamma_b^2\left(\frac{\beta_b}{\sqrt{1 - \frac{1}{\gamma_b^2\psi^2}}} - \beta_b^2\right)
+\]</div>
+<p>最后在 <span class="arithmatex">\(n_e - 1 - \rho_b\)</span> 中利用恒等式 <strong><span class="arithmatex">\(\gamma_b^2 \beta_b^2 + 1 = \gamma_b^2\)</span></strong>，把 <span class="arithmatex">\(-\gamma_b^2\beta_b^2 - 1\)</span> 合并为 <span class="arithmatex">\(-\gamma_b^2\)</span>，立即得到 <strong>Eq. (7)</strong>。</p>
+<p>问题：</p>
+<p>1.”线性 1D/3D 理论虽成熟，但无法描述强非线性区“：尾场线性1D/3D理论内容。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
